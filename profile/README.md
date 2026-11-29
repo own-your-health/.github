@@ -20,7 +20,7 @@ Each tool signs in to one kind of source as you, and hands medrec your records. 
 | [modmed](https://github.com/own-your-health/modmed-cli) | ModMed practices | Health records | A free developer app at ModMed |
 | [icanotes](https://github.com/own-your-health/icanotes-cli) | ICANotes practices | Health records | An API key from the practice's patient portal |
 | [ecw](https://github.com/own-your-health/ecw-cli) | eClinicalWorks practices | Health records and documents | Nothing: a member site |
-| [mycareplan](https://github.com/own-your-health/mycareplan-cli) | Qure4u's MyCarePlan app | Health records | Nothing: a member site |
+| [mycareplan](https://github.com/own-your-health/mycareplan-cli) | Qure4u's MyCarePlan app | Signed forms, messages, appointments, vitals | Nothing: a member site |
 | [uhc](https://github.com/own-your-health/uhc-cli) | UnitedHealthcare | Coverage, claims, EOBs | Nothing: a member site |
 | [caremark](https://github.com/own-your-health/caremark-cli) | CVS Caremark | Prescription fills, pharmacy claims | Nothing: a member site |
 | [labcorp](https://github.com/own-your-health/labcorp-cli) | Labcorp Patient | Lab results and report PDFs | Nothing: a member site |
